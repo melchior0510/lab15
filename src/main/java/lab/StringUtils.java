@@ -28,5 +28,19 @@ public final class StringUtils {
         return Character.toUpperCase(s.charAt(0)) + s.substring(1);
     }
 
-    // TODO (Даалгавар 2): public static String reverse(String s) { ... }
+    // Даалгавар 2: Өгсөн мөрийн тэмдэгтүүдийн дарааллыг эргүүлнэ.
+    public static String reverse(String s) {
+        if (s == null) {
+            return null;
+        }
+        int len = s.length();
+        if (len <= 1) {
+            return s;
+        }
+        StringBuilder sb = new StringBuilder(len);
+        for (int i = len - 1; i >= 0; i--) {
+            sb.append(s.charAt(i));
+        }
+        return sb.toString();
+    }
 }
